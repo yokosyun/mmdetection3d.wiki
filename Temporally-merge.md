@@ -1,1 +1,1 @@
-14-set-v1-mini-as-default
+[14-set-v1-mini-as-default](https://github.com/yokosyun/mmdetection3d/pull/15)
